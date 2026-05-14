@@ -61,13 +61,13 @@ const Field = ({
 );
 
 const inp =
-  'border border-gray-300 rounded-lg px-3 py-2 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-school-navy/40 focus:border-school-navy transition w-full bg-white';
+  'border border-gray-300 rounded-lg px-3 py-2 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-school-blue/40 focus:border-school-blue transition w-full bg-white';
 
 const sel = inp + ' cursor-pointer';
 
 const SectionHeading = ({ icon, title }: { icon: React.ReactNode; title: string }) => (
   <div className="flex items-center gap-2 pb-2 border-b border-gray-200 mb-4">
-    <span className="text-school-navy">{icon}</span>
+    <span className="text-school-blue">{icon}</span>
     <h3 className="text-sm font-black uppercase tracking-widest text-gray-700">{title}</h3>
   </div>
 );
@@ -78,8 +78,8 @@ const StepBadge = ({
   <div className="flex items-center gap-2">
     <div
       className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-black border-2 transition-all
-        ${done   ? 'bg-school-navy border-school-navy text-white'
-        : active ? 'bg-white border-white text-school-navy'
+        ${done   ? 'bg-school-blue border-school-blue text-white'
+        : active ? 'bg-white border-white text-school-blue'
         :          'bg-white/20 border-white/30 text-white/60'}`}
     >
       {done ? <CheckCircle size={14} /> : num}
@@ -269,7 +269,7 @@ export const Admissions = () => {
           transition={{ duration: 0.25 }}
           className="text-center p-10 sm:p-12 bg-white rounded-3xl shadow-2xl max-w-md"
         >
-          <div className="w-20 h-20 bg-blue-100 text-school-navy rounded-full flex items-center justify-center mx-auto mb-6">
+          <div className="w-20 h-20 bg-blue-100 text-school-blue rounded-full flex items-center justify-center mx-auto mb-6">
             <CheckCircle size={48} />
           </div>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Application Submitted!</h2>
@@ -305,7 +305,7 @@ export const Admissions = () => {
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden">
 
           {/* Header / step indicator */}
-          <div className="bg-school-navy px-8 py-7 text-white">
+          <div className="bg-school-blue px-8 py-7 text-white">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5">
               <div>
                 <h2 className="text-2xl font-bold">Application for Admission to School</h2>
@@ -723,7 +723,7 @@ export const Admissions = () => {
                       <button
                         type="button"
                         onClick={() => setHasSecondParent(p => !p)}
-                        className="text-sm font-semibold text-school-navy underline underline-offset-2"
+                        className="text-sm font-semibold text-school-blue underline underline-offset-2"
                       >
                         {hasSecondParent ? '− Remove second parent/guardian' : '+ Add second parent/guardian'}
                       </button>
@@ -815,12 +815,12 @@ export const Admissions = () => {
                               key={field.key}
                               className={`relative flex items-center gap-3 p-3 rounded-xl border-2 transition
                                 ${file
-                                  ? 'border-school-navy bg-blue-50'
+                                  ? 'border-school-blue bg-blue-50'
                                   : field.required
                                     ? 'border-dashed border-red-300 bg-red-50/40'
                                     : 'border-dashed border-gray-300 bg-gray-50'}`}
                             >
-                              <div className={`shrink-0 w-8 h-8 rounded-lg flex items-center justify-center ${file ? 'bg-school-navy text-white' : 'bg-gray-200 text-gray-400'}`}>
+                              <div className={`shrink-0 w-8 h-8 rounded-lg flex items-center justify-center ${file ? 'bg-school-blue text-white' : 'bg-gray-200 text-gray-400'}`}>
                                 {file ? <CheckCircle size={16} /> : <Upload size={16} />}
                               </div>
                               <div className="flex-1 min-w-0">
@@ -828,10 +828,10 @@ export const Admissions = () => {
                                   {field.label}
                                   {field.required && <span className="text-red-500 ml-1">*</span>}
                                 </div>
-                                {file && <div className="text-xs text-school-navy truncate mt-0.5">{file.name}</div>}
+                                {file && <div className="text-xs text-school-blue truncate mt-0.5">{file.name}</div>}
                                 {!file && <div className="text-xs text-gray-400 mt-0.5">No file chosen</div>}
                               </div>
-                              <label className="shrink-0 text-xs font-bold text-school-navy cursor-pointer hover:underline">
+                              <label className="shrink-0 text-xs font-bold text-school-blue cursor-pointer hover:underline">
                                 {file ? 'Change' : 'Upload'}
                                 <input
                                   type="file"
@@ -899,7 +899,7 @@ export const Admissions = () => {
                     <button
                       type="button"
                       onClick={goNext}
-                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-school-navy text-white text-sm font-bold hover:bg-school-navy/90 transition shadow"
+                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-school-blue text-white text-sm font-bold hover:bg-school-blue/90 transition shadow"
                     >
                       Next <ChevronRight size={16} />
                     </button>
@@ -907,7 +907,7 @@ export const Admissions = () => {
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="inline-flex items-center gap-2 px-7 py-2.5 rounded-xl bg-school-navy text-white text-sm font-bold hover:bg-school-navy/90 disabled:opacity-60 disabled:cursor-not-allowed transition shadow"
+                      className="inline-flex items-center gap-2 px-7 py-2.5 rounded-xl bg-school-blue text-white text-sm font-bold hover:bg-school-blue/90 disabled:opacity-60 disabled:cursor-not-allowed transition shadow"
                     >
                       {submitting ? (
                         <><span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" /> Submitting…</>

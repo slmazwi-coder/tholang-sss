@@ -103,7 +103,7 @@ async function fileToDataUrl(file: File): Promise<string> {
 
 // ─── Reusable UI ──────────────────────────────────────────────────────────────
 
-const inp = 'border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-school-navy/40 focus:border-school-navy transition w-full bg-white min-w-0';
+const inp = 'border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 focus:outline-none focus:ring-2 focus:ring-school-blue/40 focus:border-school-blue transition w-full bg-white min-w-0';
 const sel = inp + ' cursor-pointer';
 
 const Field = ({ label, required, children, className = '', error }: {
@@ -119,8 +119,8 @@ const Field = ({ label, required, children, className = '', error }: {
 );
 
 const SectionHeading = ({ title }: { title: string }) => (
-  <div className="flex items-center gap-2 pb-2 border-b-2 border-school-navy/20 mb-5">
-    <FileText size={15} className="text-school-navy shrink-0" />
+  <div className="flex items-center gap-2 pb-2 border-b-2 border-school-blue/20 mb-5">
+    <FileText size={15} className="text-school-blue shrink-0" />
     <h3 className="text-sm font-black uppercase tracking-widest text-gray-700">{title}</h3>
   </div>
 );
@@ -130,8 +130,8 @@ const StepBadge = ({ num, label, active, done }: {
 }) => (
   <div className="flex items-center gap-2">
     <div className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-black border-2 transition-all
-      ${done ? 'bg-school-navy border-school-navy text-white'
-      : active ? 'bg-white border-white text-school-navy'
+      ${done ? 'bg-school-blue border-school-blue text-white'
+      : active ? 'bg-white border-white text-school-blue'
       : 'bg-white/20 border-white/30 text-white/60'}`}>
       {done ? <CheckCircle size={14} /> : num}
     </div>
@@ -154,19 +154,19 @@ const FileUploadRow = ({ label, required, fileKey, files, onChange, highlight, c
   const file = files[fileKey];
   return (
     <div className={`flex flex-col sm:flex-row sm:items-center gap-3 p-3 rounded-xl border-2 transition
-      ${file ? 'border-school-navy bg-blue-50'
+      ${file ? 'border-school-blue bg-blue-50'
       : highlight ? 'border-amber-400 bg-amber-50 animate-pulse-slow'
       : required ? 'border-dashed border-red-300 bg-red-50/30'
       : 'border-dashed border-gray-300 bg-gray-50'}`}>
       <div className={`shrink-0 w-8 h-8 rounded-lg flex items-center justify-center
-        ${file ? 'bg-school-navy text-white' : 'bg-gray-200 text-gray-400'}`}>
+        ${file ? 'bg-school-blue text-white' : 'bg-gray-200 text-gray-400'}`}>
         {file ? <CheckCircle size={16} /> : <Upload size={16} />}
       </div>
       <div className="flex-1 min-w-0">
         <div className="text-xs font-semibold text-gray-700 leading-tight break-words">
           {label}{required && <span className="text-red-500 ml-1">*</span>}
         </div>
-        <div className={`text-xs mt-0.5 truncate ${file ? 'text-school-navy' : 'text-gray-400'}`}>
+        <div className={`text-xs mt-0.5 truncate ${file ? 'text-school-blue' : 'text-gray-400'}`}>
           {file ? file.name : 'No file chosen'}
         </div>
         {highlight && !file && countdown != null && countdown > 0 && (
@@ -186,7 +186,7 @@ const FileUploadRow = ({ label, required, fileKey, files, onChange, highlight, c
           </div>
         )}
       </div>
-      <label className="shrink-0 text-xs font-bold text-school-navy cursor-pointer hover:underline whitespace-nowrap">
+      <label className="shrink-0 text-xs font-bold text-school-blue cursor-pointer hover:underline whitespace-nowrap">
         {file ? 'Change' : 'Upload'}
         <input type="file" className="hidden" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx"
           onChange={e => onChange(fileKey, e.target.files?.[0] ?? null)} />
@@ -603,7 +603,7 @@ export const Boarding = () => {
           transition={{ duration: 0.25 }}
           className="text-center p-10 sm:p-12 bg-white rounded-3xl shadow-2xl max-w-lg"
         >
-          <div className="w-20 h-20 bg-blue-100 text-school-navy rounded-full flex items-center justify-center mx-auto mb-6">
+          <div className="w-20 h-20 bg-blue-100 text-school-blue rounded-full flex items-center justify-center mx-auto mb-6">
             <CheckCircle size={48} />
           </div>
           <h2 className="text-3xl font-bold text-gray-900 mb-2">Boarding Application Submitted!</h2>
@@ -650,7 +650,7 @@ export const Boarding = () => {
           transition={{ duration: 0.25 }}
           className="text-center p-10 sm:p-12 bg-white rounded-3xl shadow-2xl max-w-md"
         >
-          <div className={`w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 ${wasRejected ? 'bg-red-100 text-red-600' : 'bg-blue-100 text-school-navy'}`}>
+          <div className={`w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 ${wasRejected ? 'bg-red-100 text-red-600' : 'bg-blue-100 text-school-blue'}`}>
             {wasRejected ? <AlertTriangle size={48} /> : <CheckCircle size={48} />}
           </div>
           <h2 className="text-3xl font-bold text-gray-900 mb-2">
@@ -695,7 +695,7 @@ export const Boarding = () => {
         <div className="bg-white rounded-3xl shadow-xl overflow-hidden">
 
           {/* Header */}
-          <div className="bg-school-navy px-6 sm:px-8 py-7 text-white">
+          <div className="bg-school-blue px-6 sm:px-8 py-7 text-white">
             <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold">
@@ -843,7 +843,7 @@ export const Boarding = () => {
                           <thead>
                             <tr>
                               <th className="text-left px-3 py-2 bg-gray-100 text-xs font-bold text-gray-600 uppercase w-44 whitespace-nowrap">Field</th>
-                              <th className="text-left px-3 py-2 bg-school-navy/10 text-xs font-bold text-school-navy uppercase">
+                              <th className="text-left px-3 py-2 bg-school-blue/10 text-xs font-bold text-school-blue uppercase">
                                 Father / Guardian <span className="text-red-500">*</span>
                               </th>
                               <th className="text-left px-3 py-2 bg-blue-50 text-xs font-bold text-blue-600 uppercase">Mother / Relative</th>
@@ -1069,7 +1069,7 @@ export const Boarding = () => {
                         ))}
                         <button type="button"
                           onClick={() => setChildren(p => [...p, { surname:'',firstName:'',dob:'',grade:'',school:'' }])}
-                          className="text-xs text-school-navy font-semibold hover:underline">
+                          className="text-xs text-school-blue font-semibold hover:underline">
                           + Add another child
                         </button>
                       </div>
@@ -1282,7 +1282,7 @@ export const Boarding = () => {
                     <>
                       <div />
                       <button type="submit" disabled={submitting || !!gradeAgeError}
-                        className="inline-flex items-center gap-2 px-7 py-2.5 rounded-xl bg-school-navy text-white text-sm font-bold hover:bg-school-navy/90 disabled:opacity-60 disabled:cursor-not-allowed transition shadow">
+                        className="inline-flex items-center gap-2 px-7 py-2.5 rounded-xl bg-school-blue text-white text-sm font-bold hover:bg-school-blue/90 disabled:opacity-60 disabled:cursor-not-allowed transition shadow">
                         {submitting
                           ? <><span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" /> Submitting…</>
                           : <><CheckCircle size={16} /> Submit Boarding Application</>}
@@ -1298,12 +1298,12 @@ export const Boarding = () => {
 
                       {bursaryStep < 2 ? (
                         <button type="button" onClick={goBursaryNext}
-                          className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-school-navy text-white text-sm font-bold hover:bg-school-navy/90 transition shadow">
+                          className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-school-blue text-white text-sm font-bold hover:bg-school-blue/90 transition shadow">
                           Next <ChevronRight size={16} />
                         </button>
                       ) : (
                         <button type="submit" disabled={submitting}
-                          className="inline-flex items-center gap-2 px-7 py-2.5 rounded-xl bg-school-navy text-white text-sm font-bold hover:bg-school-navy/90 disabled:opacity-60 disabled:cursor-not-allowed transition shadow">
+                          className="inline-flex items-center gap-2 px-7 py-2.5 rounded-xl bg-school-blue text-white text-sm font-bold hover:bg-school-blue/90 disabled:opacity-60 disabled:cursor-not-allowed transition shadow">
                           {submitting
                             ? <><span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" /> Submitting…</>
                             : <><CheckCircle size={16} /> Submit Bursary Application</>}

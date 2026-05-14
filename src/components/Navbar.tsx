@@ -39,15 +39,15 @@ export const Navbar = () => {
               </div>
               <div className="min-w-0">
                 {/* Mobile: short name */}
-                <span className="md:hidden text-sm font-bold text-school-navy block leading-tight">
+                <span className="md:hidden text-sm font-bold text-school-blue block leading-tight">
                   Tholang SSS
                 </span>
                 {/* Desktop: full name */}
-                <span className="hidden md:block text-base font-bold text-school-navy leading-tight">
+                <span className="hidden md:block text-base font-bold text-school-blue leading-tight">
                   Tholang Senior Secondary School
                 </span>
                 <span className="text-xs font-semibold text-gray-400 tracking-wide uppercase">
-                  Excellence Through Education
+                  Education Means Progress
                 </span>
               </div>
             </Link>
@@ -59,8 +59,8 @@ export const Navbar = () => {
                 className={cn(
                   'px-4 py-2 rounded-lg text-sm font-bold transition-colors inline-flex items-center gap-2',
                   location.pathname.startsWith('/student')
-                    ? 'text-white bg-school-navy'
-                    : 'text-school-navy border border-school-navy hover:bg-school-navy hover:text-white'
+                    ? 'text-white bg-school-blue'
+                    : 'text-school-blue border border-school-blue hover:bg-school-blue hover:text-white'
                 )}
               >
                 <User size={15} /> Student Portal
@@ -71,7 +71,7 @@ export const Navbar = () => {
             <div className="md:hidden flex items-center shrink-0 ml-2">
               <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="text-gray-600 hover:text-school-navy p-2"
+                className="text-gray-600 hover:text-school-blue p-2"
                 aria-label="Open menu"
               >
                 {isOpen ? <X size={26} /> : <Menu size={26} />}
@@ -92,8 +92,8 @@ export const Navbar = () => {
                 className={cn(
                   'px-3 py-2 rounded-md text-sm font-medium transition-colors whitespace-nowrap',
                   location.pathname === link.path
-                    ? 'text-school-navy bg-blue-50 font-semibold'
-                    : 'text-gray-600 hover:text-school-navy hover:bg-gray-50'
+                    ? 'text-school-blue bg-blue-50 font-semibold'
+                    : 'text-gray-600 hover:text-school-blue hover:bg-gray-50'
                 )}
               >
                 {link.name}
@@ -115,8 +115,8 @@ export const Navbar = () => {
                 className={cn(
                   'flex items-center px-4 py-3 rounded-lg text-sm font-medium transition-colors',
                   location.pathname === link.path
-                    ? 'text-school-navy bg-blue-50 font-semibold'
-                    : 'text-gray-700 hover:text-school-navy hover:bg-gray-50'
+                    ? 'text-school-blue bg-blue-50 font-semibold'
+                    : 'text-gray-700 hover:text-school-blue hover:bg-gray-50'
                 )}
               >
                 {link.name}
@@ -130,8 +130,8 @@ export const Navbar = () => {
                 className={cn(
                   'flex items-center gap-2 px-4 py-3 rounded-lg text-sm font-bold transition-colors',
                   location.pathname.startsWith('/student')
-                    ? 'text-white bg-school-navy'
-                    : 'text-school-navy bg-blue-50 hover:bg-blue-100'
+                    ? 'text-white bg-school-blue'
+                    : 'text-school-blue bg-blue-50 hover:bg-blue-100'
                 )}
               >
                 <User size={15} /> Student Portal

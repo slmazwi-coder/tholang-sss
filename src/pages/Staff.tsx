@@ -35,10 +35,10 @@ const StaffCard = ({ member }: { member: StaffMember }) => (
         <User size={40} className="text-[#2a3f7a] opacity-25" />
       )}
     </div>
-    <h3 className="text-sm font-bold text-[#0f1f4b] leading-tight">{member.name}</h3>
+    <h3 className="text-sm font-bold text-[#006994] leading-tight">{member.name}</h3>
     <p className="text-xs text-school-blue font-semibold mt-1">{member.position}</p>
     {member.subject && (
-      <span className="mt-2 inline-block bg-[#eef0f7] text-[#0f1f4b] text-xs font-medium px-3 py-1 rounded-full">
+      <span className="mt-2 inline-block bg-[#eef0f7] text-[#006994] text-xs font-medium px-3 py-1 rounded-full">
         {member.subject}
       </span>
     )}
@@ -55,10 +55,10 @@ export const Staff = () => {
 
         {/* Header */}
         <div className="text-center mb-10">
-          <h1 className="text-4xl font-extrabold tracking-tight mb-3" style={{ color: '#0f1f4b' }}>
+          <h1 className="text-4xl font-extrabold tracking-tight mb-3" style={{ color: '#006994' }}>
             Our Staff
           </h1>
-          <div className="w-16 h-1 mx-auto rounded-full mb-4" style={{ background: '#4A90D9' }} />
+          <div className="w-16 h-1 mx-auto rounded-full mb-4" style={{ background: '#009ACD' }} />
           <p className="text-gray-500 text-base max-w-2xl mx-auto">
             Meet the dedicated team of educators and support staff at Tholang Senior Secondary School.
           </p>
@@ -72,8 +72,8 @@ export const Staff = () => {
               onClick={() => setActiveCategory(cat)}
               style={
                 activeCategory === cat
-                  ? { background: '#4A90D9', color: '#ffffff', borderColor: '#4A90D9' }
-                  : { background: '#ffffff', color: '#0f1f4b', borderColor: '#c5cfe0' }
+                  ? { background: '#009ACD', color: '#ffffff', borderColor: '#009ACD' }
+                  : { background: '#ffffff', color: '#006994', borderColor: '#c5cfe0' }
               }
               className="px-5 py-2 rounded-full text-sm font-semibold border transition-all duration-200 hover:shadow-md"
             >

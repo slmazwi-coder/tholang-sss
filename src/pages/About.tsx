@@ -34,7 +34,7 @@ export const About = () => {
             className="flex flex-col justify-center"
           >
             <div className="border-l-4 border-[#c9a84c] pl-5 mb-6">
-              <h2 className="text-2xl font-bold text-[#0f1f4b]">Our School</h2>
+              <h2 className="text-2xl font-bold text-[#006994]">Our School</h2>
             </div>
             <div className="space-y-4 text-gray-600 leading-relaxed text-base">
               {data.historyParagraphs.map((p, i) => (
@@ -59,7 +59,7 @@ export const About = () => {
                 onError={() => setCampusFailed(true)}
               />
             ) : (
-              <div className="w-full h-full bg-gradient-to-br from-[#0f1f4b] via-[#1a3a7a] to-[#0f1f4b] flex items-center justify-center">
+              <div className="w-full h-full bg-gradient-to-br from-[#006994] via-[#007BA7] to-[#006994] flex items-center justify-center">
                 <div className="text-center text-white/70 px-6">
                   <div className="mx-auto mb-3 w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center border border-white/15">
                     <ImageIcon />
@@ -82,7 +82,7 @@ export const About = () => {
         >
           {/* Section heading */}
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-extrabold text-[#0f1f4b] mb-2">Principal's Message</h2>
+            <h2 className="text-3xl font-extrabold text-[#006994] mb-2">Principal's Message</h2>
             <div className="w-16 h-1 bg-[#c9a84c] mx-auto rounded-full" />
           </div>
 
@@ -91,7 +91,7 @@ export const About = () => {
             <div className="grid grid-cols-1 md:grid-cols-3">
 
               {/* Principal Photo Column */}
-              <div className="flex flex-col items-center justify-center bg-[#0f1f4b] p-8 md:p-10">
+              <div className="flex flex-col items-center justify-center bg-[#006994] p-8 md:p-10">
                 {/* Photo frame */}
                 <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#c9a84c] shadow-xl mb-5">
                   {!principalFailed ? (
