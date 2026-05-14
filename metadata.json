@@ -1,0 +1,7 @@
+{
+  "name": "Tholang Senior Secondary School",
+  "description": "Tholang SSS is a public senior secondary school based in Ramohlakoana A/A, Matatiele, Eastern Cape. Established 1 January 1984.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

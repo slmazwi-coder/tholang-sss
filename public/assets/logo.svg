@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#0B1F3B"/>
+  <text x="100" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="48" fill="#4A90D9">T</text>
+  <text x="100" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="28" fill="#ffffff">SSS</text>
+  <rect x="40" y="155" width="120" height="3" rx="1.5" fill="#4A90D9"/>
+</svg>
