@@ -5,10 +5,14 @@ import { ChevronLeft, ChevronRight, Image as ImageIcon } from 'lucide-react';
 // Hero images live in:
 // public/assets/hero/
 const slides = [
-  { url: '/assets/hero/slide1.jpg', caption: 'Academic excellence since 1984' },
-  { url: '/assets/hero/slide2.jpg', caption: 'Discipline and pride' },
-  { url: '/assets/hero/slide3.jpg', caption: 'Our team and community' },
-  { url: '/assets/hero/slide4.jpg', caption: 'Celebrating achievements' },
+  { url: '/assets/hero/slide1.jpg', caption: 'Inkosi Albert Luthuli Oral History Awards' },
+  { url: '/assets/hero/slide2.jpg', caption: 'Dux of the School — Celebrating excellence' },
+  { url: '/assets/hero/slide3.jpg', caption: 'Provincial recognition and achievement' },
+  { url: '/assets/hero/slide4.jpg', caption: 'Representing Tholang SSS with pride' },
+  { url: '/assets/hero/slide5.jpg', caption: 'Our learners — the heart of Tholang SSS' },
+  { url: '/assets/hero/slide6.jpg', caption: 'Awards ceremony — honouring top achievers' },
+  { url: '/assets/hero/slide7.jpg', caption: 'Assembly — Education Means Progress' },
+  { url: '/assets/hero/slide8.jpg', caption: 'Community excellence and teamwork' },
 ];
 
 export const Hero = () => {
@@ -47,7 +51,7 @@ export const Hero = () => {
               onError={() => setFailed((p) => ({ ...p, [currentIndex]: true }))}
             />
           ) : (
-            <div className="h-full w-full bg-gradient-to-br from-school-navy via-[#0B2A57] to-[#081529] opacity-95 flex items-center justify-center">
+            <div className="h-full w-full bg-gradient-to-br from-school-navy via-[#007BA7] to-[#005F7F] opacity-95 flex items-center justify-center">
               <div className="text-center text-white/70 px-6">
                 <div className="mx-auto mb-3 w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center border border-white/15">
                   <ImageIcon />
@@ -89,7 +93,7 @@ export const Hero = () => {
           transition={{ duration: 0.4, ease: 'easeOut', delay: 0.1 }}
           className="text-lg md:text-2xl font-light italic"
         >
-          "Excellence Through Education"
+          "Education Means Progress"
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 10 }}

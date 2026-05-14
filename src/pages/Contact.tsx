@@ -21,11 +21,11 @@ export const Contact = () => {
             animate={{ opacity: 1, y: 0 }} 
             transition={{ duration: 0.3 }}
           >
-            <h2 className="text-2xl font-bold text-school-navy mb-8">Get in Touch</h2>
+            <h2 className="text-2xl font-bold text-school-blue mb-8">Get in Touch</h2>
             <div className="space-y-8">
 
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-blue-50 text-school-navy rounded-xl shrink-0">
+                <div className="p-3 bg-blue-50 text-school-blue rounded-xl shrink-0">
                   <MapPin size={24} />
                 </div>
                 <div>
@@ -35,7 +35,7 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-blue-50 text-school-navy rounded-xl shrink-0">
+                <div className="p-3 bg-blue-50 text-school-blue rounded-xl shrink-0">
                   <Phone size={24} />
                 </div>
                 <div>
@@ -45,7 +45,7 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-blue-50 text-school-navy rounded-xl shrink-0">
+                <div className="p-3 bg-blue-50 text-school-blue rounded-xl shrink-0">
                   <Mail size={24} />
                 </div>
                 <div>
@@ -55,7 +55,7 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-blue-50 text-school-navy rounded-xl shrink-0">
+                <div className="p-3 bg-blue-50 text-school-blue rounded-xl shrink-0">
                   <Clock size={24} />
                 </div>
                 <div>
@@ -91,7 +91,7 @@ export const Contact = () => {
                 <label className="text-sm font-bold text-gray-700">Full Name</label>
                 <input
                   type="text"
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-blue/20 outline-none"
                   placeholder="Your name"
                 />
               </div>
@@ -99,7 +99,7 @@ export const Contact = () => {
                 <label className="text-sm font-bold text-gray-700">Email Address</label>
                 <input
                   type="email"
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-blue/20 outline-none"
                   placeholder="Your email"
                 />
               </div>
@@ -107,11 +107,11 @@ export const Contact = () => {
                 <label className="text-sm font-bold text-gray-700">Message</label>
                 <textarea
                   rows={4}
-                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-navy/20 outline-none resize-none"
+                  className="w-full p-4 rounded-xl bg-white border border-gray-200 focus:ring-2 focus:ring-school-blue/20 outline-none resize-none"
                   placeholder="How can we help you?"
                 />
               </div>
-              <button className="bg-school-navy text-white w-full py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-green-800 transition-colors" type="button">
+              <button className="bg-school-blue text-white w-full py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-green-800 transition-colors" type="button">
                 Send Message <Send size={18} />
               </button>
             </form>

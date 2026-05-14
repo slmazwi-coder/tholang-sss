@@ -24,7 +24,7 @@ export const Footer = () => {
                 <h3 className="text-base font-bold leading-tight">
                   Tholang Senior Secondary School
                 </h3>
-                <p className="text-white/70 text-sm italic mt-0.5">"Excellence Through Education"</p>
+                <p className="text-white/70 text-sm italic mt-0.5">"Education Means Progress"</p>
               </div>
             </div>
 
